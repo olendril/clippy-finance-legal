@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Politique de confidentialité · Clippy Finance</title>
+<style>
+body{margin:auto;max-width:44rem;padding:2rem 1.3rem 4rem;font:1.07rem/1.65 system-ui,sans-serif;color:#172e3b;background:#fbfcfa}
+header,footer{border-block:1px solid #c8d9d4;padding:1rem 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.95rem}
+h1,h2{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(2rem,6vw,3rem)}h2{font-size:1.35rem;margin-top:2rem}
+a,strong{color:#056052}a{text-underline-offset:.2em}footer{margin-top:3rem}
+</style>
+</head>
+<body>
+<header><strong>Clippy Finance</strong><a href="conditions.html">Conditions d’utilisation</a></header>
+<main>
+<h1>Politique de confidentialité</h1>
+<p>Clippy Finance est une application personnelle de suivi de budget. Elle fonctionne sur l’ordinateur de son utilisateur. Le projet ne propose aucun espace client ni serveur central de collecte des opérations.</p>
+<h2>Accès aux comptes</h2>
+<p>L’utilisateur choisit les comptes à consulter et autorise cet accès auprès de sa banque via Enable Banking. L’application consulte les comptes, les soldes et les opérations pour produire un historique, classer les dépenses et repérer les virements internes. Elle ne demande aucun mot de passe bancaire et ne peut pas initier de paiement.</p>
+<h2>Données conservées sur l’ordinateur</h2>
+<p>La base locale chiffrée avec SQLCipher contient les informations des comptes, les soldes, les sessions, les dates de synchronisation, les opérations et les corrections. Selon la banque, les opérations peuvent inclure des noms de tiers, des IBAN, des références et des libellés détaillés. Les règles de classement sont également conservées localement.</p>
+<p>Les clés et jetons d’accès sont confiés au trousseau de secrets du système. La revue des opérations peut afficher des informations sensibles dans le terminal. L’utilisateur doit protéger sa session, les fichiers de clés téléchargés et ses sauvegardes.</p>
+<h2>Export facultatif vers Google Sheets</h2>
+<p>Après prévisualisation et confirmation, l’application peut créer un classeur privé et le mettre à jour. Elle demande l’autorisation Google <code>drive.file</code>. Les synchronisations automatiques peuvent poursuivre cet export si l’utilisateur les active.</p>
+<p>Chaque ligne peut contenir un identifiant aléatoire stable, la date, un alias de compte, la banque, le commerçant reconnu, un libellé reconstruit, le montant signé, la devise, les catégories, le statut et les indicateurs de virement interne et de récurrence. Les libellés bancaires bruts, les IBAN, les noms de contreparties et les références bancaires ne sont pas repris directement. L’utilisateur choisit les noms de commerçants et les sous-catégories publiables dans ses règles. Il doit aussi vérifier les commentaires qu’il saisit dans le classeur.</p>
+<p>Ces données restent personnelles. Les dates, les commerçants et les montants peuvent permettre une identification. Si l’utilisateur donne séparément accès à Google Drive à un assistant tel que ChatGPT, celui-ci peut lire les données du classeur selon les autorisations accordées. L’application ne transmet pas les clés bancaires à cet assistant.</p>
+<h2>Conservation et suppression</h2>
+<p>L’historique est conservé jusqu’à sa suppression par l’utilisateur. L’expiration ou la révocation d’un consentement bancaire ne supprime pas les données déjà importées. L’utilisateur peut révoquer une session dans l’application ou auprès de sa banque, arrêter les exports et retirer les autorisations Google et celles de son assistant dans les services concernés.</p>
+<p>Pour effacer les copies existantes, il faut traiter séparément la base locale, les secrets du trousseau, les fichiers téléchargés, les sauvegardes et le classeur Google, y compris sa corbeille. Chaque prestataire applique ses propres règles de conservation.</p>
+<h2>Contact</h2>
+<p>Pour cette installation personnelle, le contact est l’utilisateur qui a enregistré l’application auprès d’Enable Banking, à l’adresse de protection des données renseignée lors de cet enregistrement. Ne jamais transmettre de clé, de code de connexion ni de relevé bancaire dans une demande d’assistance.</p>
+</main>
+<footer><span>Version du 26 décembre 2026</span><a href="conditions.html">Conditions d’utilisation</a></footer>
+</body>
+</html>
